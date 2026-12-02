@@ -54,6 +54,12 @@ npm test             # Vitest: header parsing, frame counting, the API
 npm run check        # typecheck + ESLint + Prettier + tests
 ```
 
+## Design
+
+The whiteboard design this was built from: request, validation, streaming, the parse loop and every response.
+
+![Design diagram](docs/design.png)
+
 ## How it counts
 
 An MP3 is an optional ID3 tag followed by frames laid end to end. Each frame starts with a 4-byte header that says how long the frame is.
